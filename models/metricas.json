@@ -1,0 +1,16 @@
+{
+  "r2": 0.9766,
+  "mae": 2.37,
+  "rmse": 3.131,
+  "intercepto": 113.326,
+  "pendiente": -8.369,
+  "n_train": 48,
+  "n_test": 12,
+  "metodo_split": "tramo",
+  "antig_min": 1.0,
+  "antig_max": 13.0,
+  "tramos_test": [
+    "T02",
+    "T09"
+  ]
+}

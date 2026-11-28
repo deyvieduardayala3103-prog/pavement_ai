@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+.venv-1/
+.pytest_cache/
+data/fotos/*
+!data/fotos/.gitkeep
+data/patologias_registradas.csv

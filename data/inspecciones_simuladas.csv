@@ -1,0 +1,61 @@
+id_inspeccion,tramo,nombre_tramo,fecha,antiguedad,transito,imd,tipo_falla,severidad,pci,origen
+INS-001,T01,Jr. Dos de Mayo - cdra. 1-3,2019-09-21,5,Alto,5914,Escalonamiento,Baja,63.8,SIMULADO
+INS-002,T01,Jr. Dos de Mayo - cdra. 1-3,2021-06-14,7,Alto,6268,Grietas de esquina,Alta,48.6,SIMULADO
+INS-003,T01,Jr. Dos de Mayo - cdra. 1-3,2022-05-23,8,Alto,6446,Losa dividida,Media,38.4,SIMULADO
+INS-004,T01,Jr. Dos de Mayo - cdra. 1-3,2023-07-24,9,Alto,6623,Losa dividida,Alta,30.3,SIMULADO
+INS-005,T01,Jr. Dos de Mayo - cdra. 1-3,2025-02-21,11,Alto,6978,Grietas de esquina,Alta,7.1,SIMULADO
+INS-006,T01,Jr. Dos de Mayo - cdra. 1-3,2026-11-19,12,Alto,7155,Grietas transversales,Alta,0.0,SIMULADO
+INS-007,T02,Jr. Huallayco - cdra. 4-6,2019-11-11,3,Medio,1421,Despostillamiento,Baja,88.8,SIMULADO
+INS-008,T02,Jr. Huallayco - cdra. 4-6,2020-03-13,4,Medio,1463,Grietas transversales,Baja,76.4,SIMULADO
+INS-009,T02,Jr. Huallayco - cdra. 4-6,2021-07-19,5,Medio,1506,Grietas de esquina,Media,73.1,SIMULADO
+INS-010,T02,Jr. Huallayco - cdra. 4-6,2024-09-03,8,Medio,1634,Grietas de esquina,Alta,44.7,SIMULADO
+INS-011,T02,Jr. Huallayco - cdra. 4-6,2025-11-11,9,Medio,1676,Escalonamiento,Alta,39.2,SIMULADO
+INS-012,T02,Jr. Huallayco - cdra. 4-6,2026-02-23,10,Medio,1719,Losa dividida,Alta,30.7,SIMULADO
+INS-013,T03,Av. Universitaria - tramo A,2020-03-04,5,Alto,3078,Escalonamiento,Media,62.2,SIMULADO
+INS-014,T03,Av. Universitaria - tramo A,2021-07-03,6,Alto,3168,Escalonamiento,Media,56.0,SIMULADO
+INS-015,T03,Av. Universitaria - tramo A,2022-02-16,7,Alto,3258,Grietas de esquina,Media,48.6,SIMULADO
+INS-016,T03,Av. Universitaria - tramo A,2023-06-27,8,Alto,3347,Losa dividida,Alta,36.4,SIMULADO
+INS-017,T03,Av. Universitaria - tramo A,2024-01-07,9,Alto,3437,Grietas transversales,Media,25.0,SIMULADO
+INS-018,T03,Av. Universitaria - tramo A,2025-04-12,10,Alto,3527,Escalonamiento,Alta,17.2,SIMULADO
+INS-019,T04,Jr. Abtao - cdra. 2-4,2021-10-20,4,Bajo,375,Despostillamiento,Baja,85.2,SIMULADO
+INS-020,T04,Jr. Abtao - cdra. 2-4,2022-02-25,5,Bajo,385,Grietas de esquina,Media,78.3,SIMULADO
+INS-021,T04,Jr. Abtao - cdra. 2-4,2023-06-13,6,Bajo,396,Grietas de esquina,Baja,69.7,SIMULADO
+INS-022,T04,Jr. Abtao - cdra. 2-4,2024-08-17,7,Bajo,407,Despostillamiento,Baja,58.8,SIMULADO
+INS-023,T04,Jr. Abtao - cdra. 2-4,2025-05-26,8,Bajo,417,Despostillamiento,Media,57.5,SIMULADO
+INS-024,T04,Jr. Abtao - cdra. 2-4,2026-04-21,9,Bajo,428,Grietas transversales,Alta,48.4,SIMULADO
+INS-025,T05,Jr. Ayacucho - cdra. 5-7,2019-09-09,6,Medio,1223,Despostillamiento,Baja,63.5,SIMULADO
+INS-026,T05,Jr. Ayacucho - cdra. 5-7,2020-11-01,7,Medio,1259,Grietas transversales,Alta,53.1,SIMULADO
+INS-027,T05,Jr. Ayacucho - cdra. 5-7,2021-04-17,8,Medio,1296,Escalonamiento,Alta,51.5,SIMULADO
+INS-028,T05,Jr. Ayacucho - cdra. 5-7,2022-02-21,9,Medio,1333,Grietas de esquina,Alta,39.2,SIMULADO
+INS-029,T05,Jr. Ayacucho - cdra. 5-7,2024-03-09,11,Medio,1406,Losa dividida,Media,23.5,SIMULADO
+INS-030,T05,Jr. Ayacucho - cdra. 5-7,2026-08-22,13,Medio,1479,Losa dividida,Alta,3.6,SIMULADO
+INS-031,T06,Av. Alameda de la República - tramo B,2019-01-03,1,Alto,5239,Despostillamiento,Baja,100.0,SIMULADO
+INS-032,T06,Av. Alameda de la República - tramo B,2020-06-12,2,Alto,5396,Despostillamiento,Baja,89.6,SIMULADO
+INS-033,T06,Av. Alameda de la República - tramo B,2021-07-13,3,Alto,5553,Grietas de esquina,Baja,84.1,SIMULADO
+INS-034,T06,Av. Alameda de la República - tramo B,2022-07-23,4,Alto,5710,Despostillamiento,Media,73.6,SIMULADO
+INS-035,T06,Av. Alameda de la República - tramo B,2023-01-25,5,Alto,5867,Despostillamiento,Media,64.3,SIMULADO
+INS-036,T06,Av. Alameda de la República - tramo B,2024-02-18,6,Alto,6024,Grietas de esquina,Media,55.4,SIMULADO
+INS-037,T07,Jr. Leoncio Prado - cdra. 1-2,2019-07-11,3,Bajo,632,Grietas transversales,Baja,88.1,SIMULADO
+INS-038,T07,Jr. Leoncio Prado - cdra. 1-2,2020-10-27,4,Bajo,650,Grietas longitudinales,Baja,86.5,SIMULADO
+INS-039,T07,Jr. Leoncio Prado - cdra. 1-2,2021-08-08,5,Bajo,669,Escalonamiento,Baja,76.4,SIMULADO
+INS-040,T07,Jr. Leoncio Prado - cdra. 1-2,2022-12-05,6,Bajo,688,Grietas transversales,Media,68.7,SIMULADO
+INS-041,T07,Jr. Leoncio Prado - cdra. 1-2,2023-12-27,7,Bajo,707,Escalonamiento,Media,63.7,SIMULADO
+INS-042,T07,Jr. Leoncio Prado - cdra. 1-2,2026-11-07,10,Bajo,764,Grietas transversales,Media,43.5,SIMULADO
+INS-043,T08,Jr. San Martín - cdra. 8-10,2019-01-26,5,Medio,1319,Grietas transversales,Baja,66.7,SIMULADO
+INS-044,T08,Jr. San Martín - cdra. 8-10,2020-10-25,6,Medio,1358,Grietas transversales,Media,61.6,SIMULADO
+INS-045,T08,Jr. San Martín - cdra. 8-10,2021-09-24,7,Medio,1398,Escalonamiento,Baja,58.9,SIMULADO
+INS-046,T08,Jr. San Martín - cdra. 8-10,2022-10-09,8,Medio,1437,Grietas transversales,Media,46.6,SIMULADO
+INS-047,T08,Jr. San Martín - cdra. 8-10,2024-12-01,10,Medio,1516,Losa dividida,Media,34.8,SIMULADO
+INS-048,T08,Jr. San Martín - cdra. 8-10,2026-09-27,12,Medio,1595,Losa dividida,Alta,14.3,SIMULADO
+INS-049,T09,Av. Esteban Pavletich - tramo C,2020-06-04,5,Medio,1142,Escalonamiento,Baja,72.3,SIMULADO
+INS-050,T09,Av. Esteban Pavletich - tramo C,2021-04-04,6,Medio,1175,Despostillamiento,Media,64.4,SIMULADO
+INS-051,T09,Av. Esteban Pavletich - tramo C,2022-07-08,7,Medio,1208,Escalonamiento,Media,52.6,SIMULADO
+INS-052,T09,Av. Esteban Pavletich - tramo C,2023-07-05,8,Medio,1242,Escalonamiento,Media,43.4,SIMULADO
+INS-053,T09,Av. Esteban Pavletich - tramo C,2025-09-12,10,Medio,1308,Losa dividida,Alta,38.1,SIMULADO
+INS-054,T09,Av. Esteban Pavletich - tramo C,2026-12-20,11,Medio,1341,Grietas transversales,Alta,18.1,SIMULADO
+INS-055,T10,Jr. Constitución - cdra. 3-5,2019-10-17,2,Bajo,618,Grietas longitudinales,Baja,95.8,SIMULADO
+INS-056,T10,Jr. Constitución - cdra. 3-5,2021-05-26,4,Bajo,655,Despostillamiento,Media,83.4,SIMULADO
+INS-057,T10,Jr. Constitución - cdra. 3-5,2022-04-13,5,Bajo,673,Escalonamiento,Baja,83.3,SIMULADO
+INS-058,T10,Jr. Constitución - cdra. 3-5,2024-09-23,7,Bajo,710,Escalonamiento,Baja,71.9,SIMULADO
+INS-059,T10,Jr. Constitución - cdra. 3-5,2025-06-17,8,Bajo,729,Despostillamiento,Media,57.3,SIMULADO
+INS-060,T10,Jr. Constitución - cdra. 3-5,2026-04-25,9,Bajo,747,Losa dividida,Media,51.8,SIMULADO
